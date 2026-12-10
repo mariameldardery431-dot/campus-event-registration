@@ -14,6 +14,7 @@ This project was completed collaboratively by the following team members.
 - Created a Pull Request.
 - Reviewed her teammate's Pull Request and provided feedback.
 - Created and managed the team-contributions.md file to document team responsibilities and contributions.
+- Prepared a Word document version of the Team Reflection for submission.
 
 ## 2. Marian Samy Saber Gerges
 
@@ -26,6 +27,7 @@ This project was completed collaboratively by the following team members.
 - Created a separate Branch and committed her changes.
 - Created a Pull Request.
 - Reviewed her teammate's Pull Request and provided feedback.
+- Created and uploaded the team-reflection.md file to the GitHub repository.
 
 ## Team Collaboration
 
